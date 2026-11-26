@@ -2,7 +2,7 @@ INDICACIONES
 ===================================
 1.- En la semana 15 se presenta todo el proyecto, un solo entregable.
 2.- La fuente de datos propuestas son las principales y pueden ser complementadas con otras fuentes para poder obtener mas información.
-3.- Se debe incluir estadistica inferencial, le da mayor peso a su trabajo.
+3.- Se debe incluir estadística inferencial, le da mayor peso a su trabajo.
 
 CASOS ASIGNADOS
 ===================================
